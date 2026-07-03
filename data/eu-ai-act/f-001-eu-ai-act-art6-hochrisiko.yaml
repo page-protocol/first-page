@@ -1,0 +1,40 @@
+# ─── THE PAGE PROTOCOL · GENESIS LAYER ──────────────────────
+# Domain: the-first.page
+# Schema: https://pageprotocol.org/schemas/first-next-page/v1.0.0
+
+id: "f-001"
+slug: "eu-ai-act-art6-hochrisiko-klassifizierung"
+domain: "eu-regulation"
+language: "de"
+created_at: "2026-07-03T00:00:00Z"
+updated_at: "2026-07-03T00:00:00Z"
+version: "1.0.0"
+contributors: ["hamu84"]
+license: "CC-BY-4.0"
+status: "active"
+
+ai_assistance:
+  used: true
+  role: ["structuring", "summarization"]
+  human_reviewed_by: "hamu84"
+  human_review_status: "approved"
+
+# ─── GENESIS LAYER ───────────────────────────────────────────
+claim: >
+  Art. 6 EU AI Act (Verordnung (EU) 2024/1689) legt die Klassifizierungsregeln
+  für Hochrisiko-KI-Systeme fest. Ein KI-System gilt als Hochrisiko, wenn es
+  als Sicherheitsbauteil eines in Anhang I genannten Produkts dient (Art. 6 Abs. 1)
+  oder in Anhang III aufgelistete Bereiche abdeckt (Art. 6 Abs. 2).
+
+source_type: "legislation"
+source_id: "CELEX:32024R1689"
+source_url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689"
+first_published: "2024-08-01"
+verification_hash: null  # wird befüllt nach erstem cosign-Lauf
+provenance_notes: >
+  Veröffentlicht im Amtsblatt der EU, L-Reihe, 12. Juli 2024.
+  In Kraft getreten am 1. August 2024. Art. 6 gilt ab 2. August 2026
+  (24-Monate-Übergangsfrist nach Art. 113 Abs. 2).
+
+linked_last_id: "l-001"
+linked_next_id: "n-001"

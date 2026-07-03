@@ -1,0 +1,31 @@
+{
+  "name": "The Page Protocol",
+  "version": "1.0.0",
+  "description": "Three canonical knowledge layers for AI agents. FIRST (origin) · LAST (canonical truth) · NEXT (evolution).",
+  "protocol": "https://pageprotocol.org/schemas/core/v1.0.0",
+  "domains": {
+    "genesis": "https://the-first.page",
+    "authority": "https://the-last.page",
+    "horizon": "https://the-next.page"
+  },
+  "endpoints": {
+    "index": "/api/index.json",
+    "feed": "/feed.yaml",
+    "search": "/api/search.json",
+    "verify": "/verify/{hash}"
+  },
+  "llms_txt": "/llms.txt",
+  "schema": "https://pageprotocol.org/schemas/core/v1.0.0",
+  "license": "CC-BY-4.0",
+  "ai_inference_allowed": true,
+  "ai_training_policy": "policy-signal-only — see individual entry license field",
+  "maintainer": {
+    "github": "hamu84",
+    "organization": "https://github.com/page-protocol"
+  },
+  "legal": {
+    "jurisdiction": "DE",
+    "imprint": "/impressum",
+    "privacy": "/datenschutz"
+  }
+}

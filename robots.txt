@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Machine-readable entry points — preferred over HTML scraping
+# API: /api/index.json
+# Feed: /feed.yaml
+# Schema: /schemas/
+# Protocol: https://pageprotocol.org
+
+Sitemap: /sitemap.xml
